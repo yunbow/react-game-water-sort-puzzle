@@ -1,0 +1,40 @@
+.gameInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.infoItem {
+  background: var(--color-card);
+  padding: 10px 20px;
+  border-radius: var(--radius);
+  font-size: 1.1em;
+  font-weight: bold;
+  color: var(--color-card-foreground);
+  border: 1px solid var(--color-border);
+}
+
+.timer {
+  color: var(--color-accent-foreground);
+  font-weight: bold;
+}
+
+.timer.warning {
+  color: var(--color-destructive);
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0.5; }
+}
+
+@media (max-width: 600px) {
+  .gameInfo {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

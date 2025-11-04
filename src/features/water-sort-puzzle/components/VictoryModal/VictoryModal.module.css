@@ -1,0 +1,19 @@
+.victoryMessage {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--color-primary);
+  color: var(--color-primary-foreground);
+  padding: 30px;
+  border-radius: var(--radius);
+  text-align: center;
+  box-shadow: var(--shadow-2xl);
+  z-index: 1000;
+  border: 1px solid var(--color-border);
+}
+
+.victoryMessage h2 {
+  font-size: 2em;
+  margin-bottom: 15px;
+}

@@ -1,0 +1,28 @@
+.gameContainer {
+  background: var(--color-card);
+  backdrop-filter: blur(10px);
+  border-radius: var(--radius);
+  padding: 30px;
+  box-shadow: var(--shadow-xl);
+  text-align: center;
+  max-width: 800px;
+  width: 100%;
+  border: 1px solid var(--color-border);
+}
+
+.gameContainer h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  color: var(--color-card-foreground);
+}
+
+@media (max-width: 600px) {
+  .gameContainer {
+    padding: 20px;
+    margin: 10px;
+  }
+
+  .gameContainer h1 {
+    font-size: 2em;
+  }
+}
